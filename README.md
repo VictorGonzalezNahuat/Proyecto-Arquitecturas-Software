@@ -5,6 +5,6 @@
 | Nombre | Imagen |
 |--------|--------|
 |  | <img src="" width="169" height="300"> |
-| Christian Alexander Vargas Llanes | <img src="" width="109" height="300"> |
+| Christian Alexander Vargas Llanes | <img src="img/imgChristian.JPG" width="109" height="300"> |
 | Oscar de la Rosa García | <img src="" width="200" height="150"> |
 |  | <img src="" width="170" height="250"> |
