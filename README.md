@@ -6,5 +6,5 @@
 |--------|--------|
 |  Victor Manuel González Nahuat | <img src="img/imagen_victor.jpeg" width="169" height="300"> |
 | Christian Alexander Vargas Llanes | <img src="img/imgChristian.JPG" width="109" height="300"> |
-| Oscar de la Rosa García | <img src="" width="200" height="150"> |
+| Oscar de la Rosa García | <img src="img/imgOscar.JPG" width="140" height="160"> |
 | Roberto Carlos Azarcoya Fajardo | <img src="" width="170" height="250"> |
