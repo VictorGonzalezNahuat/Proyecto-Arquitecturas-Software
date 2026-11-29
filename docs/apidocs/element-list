@@ -1,0 +1,6 @@
+com.crud
+com.crud.controller
+com.crud.dto
+com.crud.model
+com.crud.repository
+com.crud.service

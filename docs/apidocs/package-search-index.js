@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.crud"},{"l":"com.crud.controller"},{"l":"com.crud.dto"},{"l":"com.crud.model"},{"l":"com.crud.repository"},{"l":"com.crud.service"}];updateSearchResults();
