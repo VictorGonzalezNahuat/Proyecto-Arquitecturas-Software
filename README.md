@@ -7,7 +7,7 @@ Aplicación web para la gestión de inventario de prendas (crear, consultar, edi
 ## Integrantes
 
 * José Francisco Montero Uc
-* Victore Manuel Gonzáles Nahuat
+* Victor Manuel González Nahuat
 * Christian Alexander Vargas Llanes
 * Oscar de la Rosa García
 * Roberto Carlos Azarcoya Fajardo
