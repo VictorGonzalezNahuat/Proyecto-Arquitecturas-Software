@@ -4,8 +4,7 @@
 
 ## Genrar la documentación
 
-La generación depende de JDK 21 (Lombok no procesa anotaciones con el JDK 27
-que trae Homebrew por defecto). Desde la raíz del proyecto:
+La generación depende de JDK 21. Desde la raíz del proyecto:
 
 ```bash
 export JAVA_HOME=$(/usr/libexec/java_home -v 21)
